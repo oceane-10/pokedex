@@ -1,6 +1,6 @@
 import * as React from "react"
 import Seo from "../../components/seo"
-import Layout from "../../components/layout"
+import Layout from "../../components/Layout"
 import { HomeTitle } from "../../styles/homepageStyles"
 import { graphql, Link } from "gatsby"
 import { PokeBlogsProps } from "../../types/articles"
