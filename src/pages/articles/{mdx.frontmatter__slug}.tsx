@@ -1,0 +1,28 @@
+import { graphql } from "gatsby"
+import Layout from "../../components/layout"
+import Seo from "../../components/seo"
+
+export const query = graphql`
+    query ($id: String) {
+        mdx(id: {eq: $id}) {
+            frontmatter {
+                title
+                date(formatString: "D MMMM YYYY")
+            }
+        }
+    }
+`
+
+const PokeBlogPost: React.FC<any> = ({ data, children }) => {
+    console.log(data, children, "individual blog post")
+    return (
+        <Layout>
+            <p>{data.mdx.frontmatter.date}</p>
+            {children}
+        </Layout>
+    )
+}
+
+export const Head = ({ data }) => <Seo title={data.mdx.frontmatter.title} />
+
+export default PokeBlogPost
