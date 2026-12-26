@@ -8,6 +8,7 @@
  * @type {import('gatsby').GatsbyConfig}
  */
 module.exports = {
+  pathPrefix: "/pokedex",
   siteMetadata: {
     title: `Pokedex`,
     description: `Application gabtsby pokedex `,
